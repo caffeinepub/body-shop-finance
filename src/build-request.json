@@ -1,0 +1,88 @@
+{
+  "kind": "build_request",
+  "title": "Fix deployment error",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-14",
+      "text": "Diagnose and resolve the deployment error preventing the body shop finance application from successfully deploying to the Internet Computer",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ],
+        "quotes": [
+          "Fix the error"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The application deploys successfully without errors",
+        "All backend canisters are created and running",
+        "All frontend assets are deployed and accessible",
+        "The deployed application loads in a browser without console errors"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Verify that the backend main.mo actor compiles without syntax errors and all Motoko type definitions are correct",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The main.mo file passes Motoko compiler validation",
+        "All type definitions match the migration schema",
+        "No type mismatches exist in function signatures"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "Ensure all frontend dependencies are properly installed and the React application builds without errors",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ]
+      },
+      "acceptanceCriteria": [
+        "npm install completes successfully",
+        "The frontend build process completes without errors",
+        "All TypeScript type checking passes",
+        "No missing imports or broken module references exist"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Validate that all canister declarations and actor references are correctly configured for both frontend and backend communication",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The frontend can successfully instantiate backend actors",
+        "Canister IDs are properly resolved",
+        "The dfx.json configuration is valid and complete"
+      ]
+    }
+  ],
+  "constraints": [
+    "Maintain all existing functionality and features",
+    "Do not modify the core transaction, customer, or invoice data structures",
+    "Preserve the single-actor architecture in backend/main.mo",
+    "Keep the migration.mo schema transformation logic intact"
+  ],
+  "nonGoals": [
+    "Adding new features or functionality",
+    "Changing the UI design or styling",
+    "Modifying business logic or calculations",
+    "Refactoring code structure beyond what's needed to fix the deployment"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

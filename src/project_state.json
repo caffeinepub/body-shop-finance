@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 9,
+  "summary": "Finance tracking app for a body shop",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-create-a-financial-transaction-entry-system-that-allows-recording-income-and-expenses-with-date-amount-category-and-description-fields",
+      "title": "Create a financial transaction entry system that allows recording income and expenses with date, amount, category, and description fields",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-transaction-categories-specific-to-body-shop-operations-including-parts-labor-paint-supplies-customer-payments-and-overhead-expenses",
+      "title": "Implement transaction categories specific to body shop operations including parts, labor, paint supplies, customer payments, and overhead expenses",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-a-financial-dashboard-showing-total-income-total-expenses-and-net-profit-loss-with-clear-visual-indicators",
+      "title": "Display a financial dashboard showing total income, total expenses, and net profit/loss with clear visual indicators",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-enable-filtering-transactions-by-date-range-to-view-finances-for-specific-time-periods",
+      "title": "Enable filtering transactions by date range to view finances for specific time periods",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-ability-to-edit-and-delete-existing-transactions",
+      "title": "Implement the ability to edit and delete existing transactions",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-cohesive-visual-theme-with-professional-automotive-industry-aesthetics-using-warm-metallic-tones-clean-typography-and-structured-layouts-that-convey-reliability-and-precision",
+      "title": "Design a cohesive visual theme with professional automotive industry aesthetics using warm metallic tones, clean typography, and structured layouts that convey reliability and precision",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-new-tax-category-to-the-transaction-categories-alongside-existing-categories-parts-labor-paintsupplies-customerpayments-overheadexpenses",
+      "title": "Add a new 'tax' category to the transaction categories alongside existing categories (parts, labor, paintSupplies, customerPayments, overheadExpenses)",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-expense-categories-breakdown-view-that-shows-total-spending-grouped-by-category-parts-labor-paint-supplies-overhead-expenses-tax-with-visual-representation",
+      "title": "Create an expense categories breakdown view that shows total spending grouped by category (parts, labor, paint supplies, overhead expenses, tax) with visual representation",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-monthly-and-yearly-financial-report-generation-that-summarizes-income-expenses-and-profit-loss-for-specified-time-periods",
+      "title": "Implement monthly and yearly financial report generation that summarizes income, expenses, and profit/loss for specified time periods",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-customer-invoicing-system-that-tracks-outstanding-balances-payments-received-and-amounts-owed-per-customer",
+      "title": "Create a customer invoicing system that tracks outstanding balances, payments received, and amounts owed per customer",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-ability-to-attach-before-and-after-photos-to-transactions",
+      "title": "Add the ability to attach before and after photos to transactions",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-income-categories-breakdown-view-that-shows-total-income-grouped-by-category-customerpayments-and-any-other-income-categories-with-visual-representation-similar-to-the-existing-expensecategoriesbreakdown-component",
+      "title": "Create an income categories breakdown view that shows total income grouped by category (customerPayments and any other income categories) with visual representation similar to the existing ExpenseCategoriesBreakdown component",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-filter-income-categories-from-the-existing-transaction-categories-customerpayments-and-display-only-income-type-categories-in-the-income-breakdown-view",
+      "title": "Filter income categories from the existing transaction categories (customerPayments) and display only income-type categories in the income breakdown view",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-diagnose-and-resolve-the-deployment-error-preventing-the-body-shop-finance-application-from-successfully-deploying-to-the-internet-computer",
+      "title": "Diagnose and resolve the deployment error preventing the body shop finance application from successfully deploying to the Internet Computer",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-2",
+      "summary": "Add detailed expense categories breakdown (parts, labor, paint, etc.)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Generate monthly/yearly financial reports",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Customer invoicing system to track what each customer owes",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Photo attachments for transactions (before/after photos)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Add tax category to transactions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Add income category breakdown similar to expense categories",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Verify that the backend main.mo actor compiles without syntax errors and all Motoko type definitions are correct",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Ensure all frontend dependencies are properly installed and the React application builds without errors",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Validate that all canister declarations and actor references are correctly configured for both frontend and backend communication",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Body Shop Finance",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

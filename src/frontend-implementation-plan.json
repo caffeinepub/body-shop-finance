@@ -1,0 +1,100 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fix Deployment Error - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-14",
+      "summary": "Diagnose and resolve deployment errors in the frontend build and asset deployment process",
+      "acceptanceCriteria": [
+        "The application deploys successfully without errors",
+        "All frontend assets are deployed and accessible",
+        "The deployed application loads in a browser without console errors"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/main.tsx",
+          "operation": "modify",
+          "description": "Verify all imports are correct and resolve any missing module references. Ensure React Query and Internet Identity providers are properly configured for production deployment."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Verify TanStack Router configuration is valid for production builds. Ensure all route imports are correctly resolved and ThemeProvider is properly initialized."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Verify the HTML entry point has correct module script references and meta tags required for Internet Computer deployment."
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Ensure all frontend dependencies are properly installed and the React application builds without errors",
+      "acceptanceCriteria": [
+        "npm install completes successfully",
+        "The frontend build process completes without errors",
+        "All TypeScript type checking passes",
+        "No missing imports or broken module references exist"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useActor.ts",
+          "operation": "modify",
+          "description": "Verify the actor creation logic correctly handles both authenticated and anonymous actors. Ensure all imports from @icp-sdk and backend interface are correctly typed and resolve without errors."
+        },
+        {
+          "path": "frontend/src/hooks/useInternetIdentity.ts",
+          "operation": "modify",
+          "description": "Verify AuthClient imports and configuration are correct. Ensure the Internet Identity authentication flow is properly typed and handles all edge cases for production deployment."
+        },
+        {
+          "path": "frontend/src/hooks/useQueries.ts",
+          "operation": "modify",
+          "description": "Verify all React Query hooks correctly reference backend methods from the backend interface. Ensure TypeScript types for ExternalBlob and other backend types are properly imported and used throughout CRUD operations."
+        },
+        {
+          "path": "frontend/src/components/TransactionForm.tsx",
+          "operation": "modify",
+          "description": "Verify ExternalBlob usage for photo uploads follows the component's usage instructions. Ensure fromBytes() and withUploadProgress() methods are correctly implemented. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/TransactionPhotoViewer.tsx",
+          "operation": "modify",
+          "description": "Verify ExternalBlob.getDirectURL() method is correctly used for displaying transaction photos. Ensure the component properly handles null photo references and loading states."
+        },
+        {
+          "path": "frontend/src/types/categories.ts",
+          "operation": "modify",
+          "description": "Verify the Category enum definitions match the backend interface exactly. Ensure all category labels and types are correctly defined for TypeScript validation."
+        },
+        {
+          "path": "frontend/src/utils/currencyFormat.ts",
+          "operation": "modify",
+          "description": "Verify bigint Time conversions are correctly implemented for backend communication. Ensure all date/timestamp utilities properly handle the backend's bigint Time type."
+        }
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "summary": "Validate that all canister declarations and actor references are correctly configured for frontend-backend communication",
+      "acceptanceCriteria": [
+        "The frontend can successfully instantiate backend actors",
+        "Canister IDs are properly resolved"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useActor.ts",
+          "operation": "modify",
+          "description": "Verify the actor instantiation logic correctly resolves canister IDs and creates valid actor instances. Ensure the hook properly handles identity changes and actor recreation for both authenticated and anonymous scenarios."
+        },
+        {
+          "path": "frontend/src/main.tsx",
+          "operation": "modify",
+          "description": "Verify the Internet Identity provider is correctly configured with the proper canister IDs and authentication options for production deployment."
+        }
+      ]
+    }
+  ]
+}
